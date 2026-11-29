@@ -16,7 +16,8 @@ depends=(
 )
 makedepends=('python-build' 'python-installer' 'python-wheel' 'python-setuptools')
 checkdepends=('python-pytest')
-source=()
+source=("$pkgname.desktop")
+sha256sums=('SKIP')
 
 build() {
   cd "$startdir"
